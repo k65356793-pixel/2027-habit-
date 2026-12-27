@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mission_bg">#090D18</color>
+    <style name="Theme.Mission" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/mission_bg</item>
+    </style>
+</resources>

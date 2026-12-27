@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_home">होम</string>
+    <string name="tab_exams">परीक्षाएँ</string>
+    <string name="tab_check">फ़ोन जाँच</string>
+    <string name="tab_settings">सेटिंग्स</string>
+    <string name="home_title">आपका मिशन यहाँ से शुरू</string>
+    <string name="home_body">यह बुनियादी build है। परीक्षाएँ और पढ़ाई का data अगले phases में आएगा।</string>
+    <string name="version">Version %1$s</string>
+    <string name="exams_empty">अभी कोई परीक्षा नहीं। परीक्षा जोड़ना Phase 1B में आएगा।</string>
+    <string name="check_intro">देखें कि इस फ़ोन पर No Scroll की कौन-सी permission चलती है। कुछ block या save नहीं होता।</string>
+    <string name="usage_title">Usage access</string>
+    <string name="overlay_title">दूसरे apps के ऊपर दिखाना</string>
+    <string name="granted">चालू</string>
+    <string name="not_granted">बंद</string>
+    <string name="open_settings">Permission settings खोलें</string>
+    <string name="restricted_help">अगर Android “Restricted setting” दिखाए: App info खोलें, ⋮ दबाएँ, “Allow restricted settings” चुनें, फिर दोबारा कोशिश करें।</string>
+    <string name="open_app_info">App info खोलें</string>
+    <string name="usage_test">जाँच: आख़िरी app पढ़ें</string>
+    <string name="usage_result">पिछला दूसरा app: %1$s</string>
+    <string name="usage_none">कुछ नहीं मिला। कोई दूसरा app खोलें, लौटकर दोबारा जाँचें।</string>
+    <string name="overlay_test">जाँच: 5 सेकंड में block screen</string>
+    <string name="overlay_wait">अब कोई दूसरा app खोलें</string>
+    <string name="overlay_message">Test block screen\nबंद करने के लिए छुएँ</string>
+    <string name="overlay_failed">Block screen नहीं दिखा सका</string>
+    <string name="a11y_title">Accessibility (सिर्फ़ Lab जाँच)</string>
+    <string name="a11y_open">Accessibility settings खोलें</string>
+    <string name="language">भाषा</string>
+    <string name="language_system">फ़ोन की भाषा</string>
+</resources>

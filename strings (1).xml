@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MISSION 2027</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_exams">Exams</string>
+    <string name="tab_check">Phone check</string>
+    <string name="tab_settings">Settings</string>
+    <string name="home_title">Your mission starts here</string>
+    <string name="home_body">This is the foundation build. Your exams and study data come in the next phases.</string>
+    <string name="version">Version %1$s</string>
+    <string name="exams_empty">No exams yet. Adding exams arrives in Phase 1B.</string>
+    <string name="check_intro">Check which No Scroll permissions work on this phone. Nothing is blocked or saved.</string>
+    <string name="usage_title">Usage access</string>
+    <string name="overlay_title">Display over other apps</string>
+    <string name="granted">Allowed</string>
+    <string name="not_granted">Not allowed</string>
+    <string name="open_settings">Open permission settings</string>
+    <string name="restricted_help">If Android says “Restricted setting”: open App info, tap ⋮, choose “Allow restricted settings”, then try again.</string>
+    <string name="open_app_info">Open App info</string>
+    <string name="usage_test">Test: read last used app</string>
+    <string name="usage_result">Last other app: %1$s</string>
+    <string name="usage_none">Nothing found. Open another app, come back and test again.</string>
+    <string name="overlay_test">Test: show block screen in 5 seconds</string>
+    <string name="overlay_wait">Now open another app</string>
+    <string name="overlay_message">Test block screen\nTap to close</string>
+    <string name="overlay_failed">Could not show the block screen</string>
+    <string name="a11y_title">Accessibility (Lab test only)</string>
+    <string name="a11y_open">Open Accessibility settings</string>
+    <string name="language">Language</string>
+    <string name="language_system">Phone language</string>
+</resources>
